@@ -42,6 +42,14 @@ python -m streamlit run app.py
 - Uses historical California housing data.
 - Not intended for current property valuations.
 
+## Application Demo
+
+### Prediction 1
+![Prediction 1](prediction-1.png)
+
+### Prediction 2
+![Prediction 2](prediction-2.png)
+
 ## Author
 
 Durniber Debnath
